@@ -1,0 +1,7 @@
+# Your trading record and generated reports are private. Keep them out of a public repo.
+journal/
+reports/
+
+__pycache__/
+.DS_Store
+.claude/settings.local.json
