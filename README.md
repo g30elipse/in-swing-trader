@@ -155,7 +155,9 @@ python3 $S/test_journal.py
 Your trades go to `journal/` and reports to `reports/`. Both are in `.gitignore`, so they stay on your machine.
 Back up `journal/paper.jsonl` yourself.
 
-## Credits
+## Licence and credits
+
+[MIT](LICENSE).
 
 Pattern detection in `scripts/vcp_core/` comes from
 [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills), © 2026 TraderMonty,
